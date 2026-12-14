@@ -2,7 +2,7 @@
 
 ## Project Context
 
-Arnav is competing **solo** in the **Google x Scaler PromptWars** hackathon on **2026-05-18** (10am–7pm, 9 hours).
+MrCyberNaut is competing **solo** in the **Google x Scaler PromptWars** hackathon on **2026-05-18** (10am–7pm, 9 hours).
 
 - **Format:** Secret challenge revealed on-site. 2-3 hours to build. Live demo to panel of judges. Winners announced same day.
 - **Tool:** Google Antigravity or Google AI Studio
@@ -160,10 +160,10 @@ No existing tool (Harvey, Spellbook, Ironclad, Kira, LegalOn) generates:
 
 ## Rules for Claude in This Project
 
-- Arnav is **solo**. All suggestions must be executable by one person in the time available.
+- MrCyberNaut is **solo**. All suggestions must be executable by one person in the time available.
 - **Scope aggressively small.** One thing done brilliantly > ambitious half-broken project.
 - **Never generate hallucinated legal claims.** Always tie to real law, regulation, or standard.
-- Arnav explicitly asked to be corrected with proof and logic — do this freely and confidently.
+- MrCyberNaut explicitly asked to be corrected with proof and logic — do this freely and confidently.
 - Default to Google-stack tools: Antigravity, AI Studio, Stitch, Gemini, Firebase, Cloud Run.
 - Keep responses concise — he's time-pressured.
 - All features must map back to the Problem Statement 01 evaluation criteria.

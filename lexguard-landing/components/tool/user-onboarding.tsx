@@ -58,7 +58,7 @@ export function UserOnboarding({ onComplete }: Props) {
               type="text"
               value={name}
               onChange={(e) => { setName(e.target.value); setError(""); }}
-              placeholder="Arnav Sawant"
+              placeholder="MrCyberNaut"
               className="w-full px-3 py-2.5 rounded-sm text-sm transition-colors outline-none"
               style={{
                 background: "var(--void-3)",
